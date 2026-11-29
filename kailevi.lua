@@ -2589,7 +2589,7 @@ do
         local CreateWindow = Lib.CreateWindow
 
         getgenv().Window = CreateWindow(Lib, {
-            Title = "Skider Levi [Developer]",
+            Title = "Skider HUBLevi",
             SubTitle = "By Mtrchill",
             TabWidth = 125,
             Size = UDim2.fromOffset(500, 350),
