@@ -2589,8 +2589,8 @@ do
         local CreateWindow = Lib.CreateWindow
 
         getgenv().Window = CreateWindow(Lib, {
-            Title = "Ayush Levi [Developer]",
-            SubTitle = "by Ayush",
+            Title = "Skider Levi [Developer]",
+            SubTitle = "By Mtrchill",
             TabWidth = 125,
             Size = UDim2.fromOffset(500, 350),
             Acrylic = false,
@@ -8934,7 +8934,7 @@ end
         TextButton.Size = UDim2.new(1, 0, 1, 0)
         local ImageLabel = Instance.new("ImageLabel", Frame)
         ImageLabel.AnchorPoint = Vector2.new(0, 0)
-        ImageLabel.Image = "rbxassetid://5009915795"
+        ImageLabel.Image = "rbxassetid://90412962524051"
         ImageLabel.BackgroundTransparency = 1
         ImageLabel.Size = UDim2.new(0, getgenv().UIToggled and 40 or 30, 0, getgenv().UIToggled and 40 or 30)
         ImageLabel.AnchorPoint = Vector2.new(0.5, 0.5)
